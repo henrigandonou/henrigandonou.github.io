@@ -11,4 +11,4 @@ Bienvenue sur le repository officiel du site web de **Henri Gandonou**, destiné
 - **script.js** : Script JavaScript pour interactions simples
 
 ## 🌐 URL du site
-Le site est hébergé gratuitement via **GitHub Pages** :
+Le site est hébergé gratuitement via **GitHub Pages** : henrigandonou.github.io
